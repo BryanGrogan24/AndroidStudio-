@@ -42,8 +42,9 @@ public class DynamicTable {
     }
 
     public void crearCabecera(){
-        nuevaCelda();
+        nuevaFila();
         for (String titulo : cabecera) {
+            nuevaCelda();
             celda.setText(titulo);
             celda.setTextSize(18);
             celda.setTypeface(null, Typeface.BOLD);

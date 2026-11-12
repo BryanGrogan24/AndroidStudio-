@@ -1,26 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/tblistado"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent">
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="horizontal">
-
-        <Button
-            android:layout_width="492dp"
-            android:layout_height="99dp"
-            android:text="Button" />
-
-        <TextView
-            android:id="@+id/txtvacio"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="TextView" />
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp" android:fitsSystemWindows="true">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Registros" android:textSize="24sp" android:textStyle="bold" android:layout_marginBottom="16dp" />
+        <TextView android:id="@+id/txtvacio" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="No hay registros" android:visibility="gone" android:padding="16dp" />
+        <TableLayout android:id="@+id/tblistado" android:layout_width="match_parent" android:layout_height="wrap_content" android:stretchColumns="*" />
+        <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Regresar" android:onClick="Regresar" />
     </LinearLayout>
-</androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
